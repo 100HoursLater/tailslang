@@ -400,7 +400,7 @@ class C_parser {
                 print("Okay What the fuck?!")
 
 
-              } else (SL_linecount == null) {
+              } else {
 
                 print("No includes present")
 
